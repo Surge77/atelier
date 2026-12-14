@@ -61,7 +61,12 @@ def resolve_within(base: Path, *parts: str) -> Path:
         raise InputValidationError("Empty path component.")
 
     base_resolved = base.resolve()
-    candidate = base_resolved.joinpath(*(str(part) for part in parts)).resolve()
+    # Treat "\" as a separator on every OS. On POSIX, "..\\x" would otherwise
+    # be one harmless filename, and the same identifier would escape the base
+    # once the app runs on Windows. Identifiers are UUIDs, so no valid one
+    # contains a backslash.
+    normalized = (str(part).replace("\\", "/") for part in parts)
+    candidate = base_resolved.joinpath(*normalized).resolve()
 
     if not candidate.is_relative_to(base_resolved):
         raise InputValidationError(
