@@ -25,11 +25,11 @@ dependencies = [
     "python-pptx==1.0.2",
     "pypdf==6.19.0",
     "pypdfium2==5.13.0",
-    "pillow==12.3.0",
+    "pillow==13.0.0",
 
     # --- Retrieval ---
     "chromadb==1.5.9",
-    "fastembed==0.8.0",
+    "fastembed==0.9.1",
 
     # --- LLM providers (all three adapters ship; one is selected at runtime) ---
     "groq==1.7.0",
@@ -46,7 +46,7 @@ dependencies = [
 pinecone = ["pinecone==10.0.0"]
 # Tavily is optional; the keyless DuckDuckGo provider is the fallback.
 tavily = ["tavily-python==0.8.4"]
-ui = ["streamlit==1.64.0"]
+ui = ["streamlit==1.67.0"]
 dev = [
     "pytest==9.1.1",
     "pytest-cov==7.1.0",
