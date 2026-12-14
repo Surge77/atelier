@@ -34,7 +34,7 @@ dependencies = [
     # --- LLM providers (all three adapters ship; one is selected at runtime) ---
     "groq==1.7.0",
     "openai==3.66.0",
-    "anthropic==1.7.0",
+    "anthropic==2.20.0",
 
     # --- Web research ---
     "httpx==0.29.0",
