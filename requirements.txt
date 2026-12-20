@@ -33,7 +33,7 @@ fastembed==0.9.1
 # --- LLM providers: all three adapters ship, one is chosen via ATELIER_LLM_PROVIDER ---
 groq==1.7.0
 openai==3.66.0
-anthropic==1.7.0
+anthropic==2.22.0
 
 # --- Web research ---
 httpx==0.29.0
