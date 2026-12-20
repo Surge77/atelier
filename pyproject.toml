@@ -43,7 +43,7 @@ dependencies = [
 
 [project.optional-dependencies]
 # Pinecone is only needed when ATELIER_VECTOR_BACKEND=pinecone.
-pinecone = ["pinecone==10.3.0"]
+pinecone = ["pinecone==11.0.0"]
 # Tavily is optional; the keyless DuckDuckGo provider is the fallback.
 tavily = ["tavily-python==0.8.5"]
 ui = ["streamlit==1.68.0"]
