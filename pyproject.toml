@@ -8,9 +8,9 @@ license = { text = "MIT" }
 
 dependencies = [
     # --- API layer ---
-    "fastapi==0.167.0",
-    "uvicorn[standard]==0.56.0",
-    "python-multipart==0.0.34",
+    "fastapi==0.168.2",
+    "uvicorn[standard]==0.58.0",
+    "python-multipart==0.0.36",
     "sse-starlette==3.7.1",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.4",
@@ -29,11 +29,11 @@ dependencies = [
 
     # --- Retrieval ---
     "chromadb==1.5.9",
-    "fastembed==0.9.1",
+    "fastembed==0.10.0",
 
     # --- LLM providers (all three adapters ship; one is selected at runtime) ---
     "groq==1.7.0",
-    "openai==3.66.0",
+    "openai==3.72.0",
     "anthropic==1.7.0",
 
     # --- Web research ---
@@ -52,7 +52,7 @@ dev = [
     "pytest-cov==7.1.0",
     "pytest-asyncio==1.5.0",
     "respx==0.23.1",
-    "ruff==0.17.7",
+    "ruff==0.17.8",
     "pyright==1.1.414",
 ]
 
