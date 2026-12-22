@@ -23,7 +23,7 @@ dependencies = [
     # Deliberately not PyMuPDF: it is AGPL-3.0.
     "python-docx==1.2.0",
     "python-pptx==1.0.2",
-    "pypdf==6.19.0",
+    "pypdf==7.2.0",
     "pypdfium2==5.15.2",
     "pillow==13.0.0",
 
