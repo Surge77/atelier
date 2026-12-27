@@ -8,9 +8,9 @@ license = { text = "MIT" }
 
 dependencies = [
     # --- API layer ---
-    "fastapi==0.167.0",
-    "uvicorn[standard]==0.56.0",
-    "python-multipart==0.0.34",
+    "fastapi==0.168.4",
+    "uvicorn[standard]==0.58.0",
+    "python-multipart==0.0.37",
     "sse-starlette==3.7.1",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.4",
@@ -24,16 +24,16 @@ dependencies = [
     "python-docx==1.2.0",
     "python-pptx==1.0.2",
     "pypdf==6.19.0",
-    "pypdfium2==5.15.2",
+    "pypdfium2==5.16.0",
     "pillow==13.0.0",
 
     # --- Retrieval ---
     "chromadb==1.5.9",
-    "fastembed==0.9.1",
+    "fastembed==0.10.0",
 
     # --- LLM providers (all three adapters ship; one is selected at runtime) ---
     "groq==1.7.0",
-    "openai==3.66.0",
+    "openai==3.76.1",
     "anthropic==1.7.0",
 
     # --- Web research ---
@@ -46,13 +46,13 @@ dependencies = [
 pinecone = ["pinecone==10.3.0"]
 # Tavily is optional; the keyless DuckDuckGo provider is the fallback.
 tavily = ["tavily-python==0.8.5"]
-ui = ["streamlit==1.68.0"]
+ui = ["streamlit==1.69.0"]
 dev = [
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "pytest-asyncio==1.5.0",
     "respx==0.23.1",
-    "ruff==0.17.7",
+    "ruff==0.17.8",
     "pyright==1.1.414",
 ]
 
